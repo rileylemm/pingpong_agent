@@ -1,0 +1,10 @@
+name: "wcount"
+goal: "Count lines, words, and characters from stdin or a file."
+cli:
+  command: "wcount"
+  flags:
+    - ["-f", "--file", "optional path"]
+success:
+  - "wcount < file.txt prints 3 integers: lines words chars"
+edges:
+  - "empty input prints 0 0 0" 
